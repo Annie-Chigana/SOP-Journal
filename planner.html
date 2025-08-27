@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monthly Planner</title>
+    <link rel="stylesheet" href="planner.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Overpass:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    <div id="planner-section">
+    <h1 class="title" id="selected-title">THE SPIRIT OF PROPHECY</h1>
+
+    <div class="sub-section-container">
+        <div class="sub-section-content">
+            <div>
+                <h3>MONTHLY PLANNER</h3>
+                <p class="month" id="current-month">Month</p>
+            </div>
+            <img src="Daco_4379384.png" alt="praying hands">
+           
+            
+        </div>
+    </div>
+
+    <div class="planner-dates">
+        <div class="week-section">
+            <div class="write" id="week-title">Sabbath week</div>
+            <div class="write">Week: 1</div>
+            <div class="write">Week: 2</div>
+            <div class="write">Week: 3</div>
+            <div class="write">Week: 4</div>
+        </div>
+
+        <div class="chapter-section">
+            <div class="write" id="chapter-title">Chapter</div>
+            <div class="write" id="write-chapter-1"></div>
+            <div class="write" id="write-chapter-2"></div>
+            <div class="write" id="write-chapter-3"></div>
+            <div class="write" id="write-chapter-4"></div>
+        </div>
+    </div>
+
+    <div class="prayer">
+        <h3>PRAYER FOR THE LESSON</h3>
+
+        <div class="prayer-notes">
+            <textarea id="notes" class="dotted-textarea" rows="10"></textarea>
+        </div>
+    </div>
+
+    <button id="save-image">Download</button>
+    </div>
+</body>
+<script src="planner.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<script src="firebase.js"></script>
+
+</html>

@@ -1,0 +1,92 @@
+#planner-section {
+    padding:20px;
+    margin:20px;
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}  
+
+h1 {
+  font-family: "Ubuntu", sans-serif;
+  font-weight:0;
+  font-style: normal;
+  font-size: 15px;
+  color:rgb(156, 77, 8);
+}
+h3, p {
+    font-family: "Ubuntu", sans-serif;
+    font-size:15px;
+}
+
+img {
+    max-width: 20%;
+}
+
+.sub-section-container {
+    border: 1px solid rgb(200, 109, 12);
+    border-radius: 10px;
+    padding: 20px;
+    margin: 20px;
+    width: 300px;
+}
+
+.sub-section-content {
+    display:flex;
+    background-color: rgb(253, 236, 220);
+    padding: 10px;
+    width: 280px;
+    border-radius: 10px;
+    gap:70px;
+}
+
+.planner-dates {
+    display:flex;
+}
+
+.write {
+    background-color: rgb(253, 236, 220);
+    border-radius: 10px;
+    padding: 10px;
+    margin:10px;
+    width: 150px;
+    height:20px;
+    font-family: "Ubuntu", sans-serif;
+}
+
+#week-title {
+    background-color: orange;
+    text-align: center;
+}
+
+#chapter-title {
+    background-color: rgb(191, 65, 65);
+    text-align: center;
+}
+
+.prayer {
+    font-family: "Ubuntu", sans-serif;
+}
+
+textarea {
+   border: 1px solid rgb(200, 109, 12);
+   border-radius: 10px;
+   padding:20px;
+   width:300px;
+   height: 50px;
+   font-family: "Ubuntu", sans-serif;
+}
+
+.prayer > h3 {
+    text-align: center;
+}
+
+#save-image {
+    margin:20px;
+    padding:10px;
+    border-radius: 10px;
+    background-color: rgb(200, 109, 12);;
+    color: white;
+    border: 1px solid rgb(200, 109, 12);
+    font-family: "Ubuntu", sans-serif;
+}

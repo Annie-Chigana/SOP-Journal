@@ -1,0 +1,41 @@
+body {
+    font-family: "Ubuntu", sans-serif;
+    margin: 0;
+    padding:0;
+}
+
+h1 {
+    text-align: center;
+    color: rgb(171, 84, 12);
+}
+
+ul {
+    margin-right: 40px;
+    list-style-type:none;
+}
+
+a {
+    text-decoration: none;
+    color:rgb(171, 84, 12);
+    text-align: center;
+}
+
+li {
+    text-align:center;
+    background-color: rgb(253, 236, 220);
+    padding: 20px;
+    border: 1px solid rgb(171, 84, 12);
+    border-radius: 10px;
+    gap: 10px;
+    margin:10px;
+}
+
+li:hover {
+    cursor:pointer;
+    background-color:rgb(171, 84, 12);
+    color: rgb(253, 236, 220);
+}
+
+a:hover {
+    color: rgb(253, 236, 220);
+}

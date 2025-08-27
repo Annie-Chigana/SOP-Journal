@@ -1,0 +1,34 @@
+{
+    "books": [
+    {
+        "id": 1,
+        "chapters": 73,
+        "title": "Patriachs and Prophets",
+        "pdf": "/books/Patriachs _and_Prophets.pdf"
+    },
+    {
+        "id": 2,
+        "chapters": 60,
+        "title": "Prophets and Kings",
+        "pdf": "/books/Prophets and Kings.pdf"
+    },
+    {
+        "id": 3,
+        "chapters": 58,
+        "title": "The Acts of the Apostles",
+        "pdf": "/books/The Acts of the Apostles.pdf"
+    },
+    {
+        "id": 4,
+        "chapters": 87,
+        "title": "The Desire of Ages",
+        "pdf": "/books/The Desire of Ages.pdf"
+    },
+    {
+        "id": 5,
+        "chapters": 42,
+        "title": "The Great Controversy",
+        "pdf": "/books/The Great Controversy.pdf"
+    }
+]
+}
